@@ -1,0 +1,29 @@
+{
+  "name": "ghost-writer",
+  "version": "1.0.0",
+  "description": "CLI wrapper around Ghost Admin API for AI agent workflows",
+  "type": "module",
+  "bin": {
+    "ghost-writer": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite build && node ./dist/index.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@tryghost/admin-api": "^1.14.7",
+    "commander": "^14.0.0",
+    "dotenv": "^17.0.0",
+    "marked": "^18.0.0",
+    "turndown": "^7.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/turndown": "^5.0.0",
+    "typescript": "^5.0.0",
+    "vite": "^5.0.0"
+  },
+  "keywords": ["ghost", "cms", "cli", "markdown"],
+  "license": "MIT"
+}
